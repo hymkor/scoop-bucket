@@ -21,7 +21,7 @@ Repositories
 * [Update-Exe-All.ps1](https://github.com/hymkor/Update-Exe-All.ps1) 0.3.0 - A PowerShell script that overwrites the specified executable file to a file with the same name in the directory specified by the environment variable PATH
 * [bine](https://github.com/hymkor/bine) 0.10.2 - Bine - A terminal binary editor
 * [binview](https://github.com/hymkor/bine) 0.10.2 - Bine - A terminal binary editor
-* [csvi](https://github.com/hymkor/csvi) 1.26.0 - Terminal CSV Editor
+* [csvi](https://github.com/hymkor/csvi) 1.27.0 - Terminal CSV Editor
 * [csview](https://github.com/hymkor/csview) 1.5.0 - The unbreakabe CSV editor - "CSView"
 * [cure](https://github.com/hymkor/cure) 0.3.1 - CURE.exe - Color-Unicoded moRE.exe
 * [downpour](https://github.com/hymkor/downpour) 0.2.0 - Makes cloud files offline-ready by opening them before app access
@@ -47,7 +47,7 @@ Repositories
 * [make-howto-insta11](https://github.com/hymkor/make-howto-insta11) 0.4.0 - Output how to install our application with the scoop installer for README.md like this.
 * [make-scoop-bucket-index](https://github.com/hymkor/make-scoop-bucket-index) 0.0.4 - Make README.md of the bucket repository
 * [make-scoop-manifest](https://github.com/hymkor/make-scoop-manifest) 0.11.1 - Make the manifest file of the scoop-installer
-* [melw](https://github.com/hymkor/melw) 0.5.0 - Melw - Markdown Editor Like WikiEngine
+* [melw](https://github.com/hymkor/melw) 0.5.2 - Melw - Markdown Editor Like WikiEngine
 * [minipage](https://github.com/hymkor/minipage) 0.13.0 - Minimal Static Page Generator
 * [nemo](https://github.com/hymkor/nemo) 0.5.0 - A terminal pager for Go, usable both as a CLI and as a library
 * [pipe2excel](https://github.com/hymkor/pipe2excel) 0.5.2 - Make Pipeline To Excel and send each CSV To Excel cell as a string
@@ -73,11 +73,14 @@ Repositories
 * [zar](https://github.com/hymkor/zar) 0.2.3 - tarlike zipclone
 
 benhoyt
-* [goawk](https://github.com/benhoyt/goawk) 1.32.0 - A POSIX-compliant AWK interpreter written in Go, with CSV support
+* [goawk](https://github.com/benhoyt/goawk) 1.33.0 - A POSIX-compliant AWK interpreter written in Go, with CSV support
 
 mattn
-* [bsky](https://github.com/mattn/bsky) 0.0.82 - A cli application for bluesky social
+* [bsky](https://github.com/mattn/bsky) 0.0.83 - A cli application for bluesky social
 * [twty](https://github.com/mattn/twty) 0.1.8 - command-line twitter client written in golang
+
+naoya2k
+* [ahrt](https://github.com/naoya2k/ahrt) 0.10.0 - Animated HDR video Terminal emulator
 
 nyaosorg
 * [box](https://github.com/nyaosorg/go-box) 3.1.1 - go-box - interactive item selector for the terminal
