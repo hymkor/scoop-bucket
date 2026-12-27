@@ -73,7 +73,7 @@ Repositories
 * [zar](https://github.com/hymkor/zar) 0.2.3 - tarlike zipclone
 
 benhoyt
-* [goawk](https://github.com/benhoyt/goawk) 1.33.0 - A POSIX-compliant AWK interpreter written in Go, with CSV support
+* [goawk](https://github.com/benhoyt/goawk) 1.34.0 - A POSIX-compliant AWK interpreter written in Go, with CSV support
 
 mattn
 * [bsky](https://github.com/mattn/bsky) 0.0.83 - A cli application for bluesky social
