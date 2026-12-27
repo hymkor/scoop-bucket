@@ -80,7 +80,7 @@ mattn
 * [twty](https://github.com/mattn/twty) 0.1.8 - command-line twitter client written in golang
 
 naoya2k
-* [ahrt](https://github.com/naoya2k/ahrt) 0.10.0 - Animated HDR video Terminal emulator
+* [ahrt](https://github.com/naoya2k/ahrt) 0.14.0 - Animated HDR video Terminal emulator
 
 nyaosorg
 * [box](https://github.com/nyaosorg/go-box) 3.1.1 - go-box - interactive item selector for the terminal
