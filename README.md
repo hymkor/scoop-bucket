@@ -46,7 +46,7 @@ Repositories
 * [log2web](https://github.com/hymkor/log2web) 0.1.0 - Showing the last 1024 bytes of the logfile to web via http
 * [make-howto-insta11](https://github.com/hymkor/make-howto-insta11) 0.4.0 - Output how to install our application with the scoop installer for README.md like this.
 * [make-scoop-bucket-index](https://github.com/hymkor/make-scoop-bucket-index) 0.0.4 - Make README.md of the bucket repository
-* [make-scoop-manifest](https://github.com/hymkor/make-scoop-manifest) 0.11.1 - Make the manifest file of the scoop-installer
+* [make-scoop-manifest](https://github.com/hymkor/make-scoop-manifest) 0.12.0 - This tool generates a Scoop manifest file for your application using information from GitHub Releases
 * [melw](https://github.com/hymkor/melw) 0.5.2 - Melw - Markdown Editor Like WikiEngine
 * [minipage](https://github.com/hymkor/minipage) 0.13.0 - Minimal Static Page Generator
 * [nemo](https://github.com/hymkor/nemo) 0.5.0 - A terminal pager for Go, usable both as a CLI and as a library
